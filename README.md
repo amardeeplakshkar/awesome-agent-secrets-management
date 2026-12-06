@@ -1,2 +1,66 @@
-# awesome-agent-secrets-management
-A curated list of 20 agent secrets management tools - Infisical, Agent Vault, OneCLI, HashiCorp Vault and more vaults, brokers and scanners that keep API keys out of AI agents.
+# 🔐 Awesome Agent Secrets Management
+
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-agent-secrets-management/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-agent-secrets-management/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-20-blue.svg)](https://github.com/amardeeplakshkar/awesome-agent-secrets-management)
+
+A curated list of agent secrets management tools - Infisical, Agent Vault, OneCLI, HashiCorp Vault and more vaults, brokers, secrets platforms and scanners that keep API keys out of AI agents.
+
+## Why This List
+
+AI agents need API keys to do useful work, but a long-lived key in a prompt, .env file or agent memory is a key that can leak. This list keeps it simple: 20 agent secrets management tools, covering agent vaults and brokers, secrets platforms, encryption, sync and agent-safe config tools, and secret scanners. General password managers for people do not fit this list. Each entry is one line: name, what it does, and link.
+
+## Contents
+
+- Agent Vaults and Brokers
+- Secrets Platforms
+- Encryption, Sync and Agent-Safe Config
+- Secret Scanning Tools
+- Contributing
+- License
+
+## Agent Vaults and Brokers
+
+| Tool | What it does |
+| --- | --- |
+| [Infisical Agent Vault](https://infisical.com/docs/documentation/platform/agent-vault/overview) | Credential proxy that attaches real credentials to agent requests so agents never see them. |
+| [OneCLI](https://github.com/onecli/onecli) | Open-source credential gateway that injects API keys at request time so agents never hold them. |
+| [Akeyless](https://www.akeyless.io) | Secrets management platform for machines and AI agents that brokers access without exposing credentials. |
+
+## Secrets Platforms
+
+| Tool | What it does |
+| --- | --- |
+| [Infisical](https://github.com/Infisical/infisical) | Open-source platform for secrets, certificates, access and AI agent access. |
+| [HashiCorp Vault](https://github.com/hashicorp/vault) | Secrets management tool with secure storage, dynamic secrets and privileged access control. |
+| [OpenBao](https://github.com/openbao/openbao) | Open-source secrets manager for storing and distributing secrets, certificates and keys. |
+| [Doppler](https://github.com/DopplerHQ/cli) | Secrets and configuration platform with a CLI that injects secrets into applications. |
+| [1Password Connect](https://github.com/1Password/connect) | Server and CLI that give applications and infrastructure access to 1Password secrets. |
+| [Keeper Secrets Manager](https://github.com/Keeper-Security/secrets-manager) | Zero-knowledge platform for infrastructure secrets with machine and CI/CD access. |
+| [CyberArk Conjur](https://github.com/cyberark/conjur) | Secrets manager for privileged users and machine identities in applications and infrastructure. |
+| [AWS Secrets Manager](https://docs.aws.amazon.com/secretsmanager/latest/userguide/auth-and-access_iam-policies.html) | AWS service that stores secrets and controls retrieval by applications and IAM roles. |
+| [Azure Key Vault](https://docs.microsoft.com/azure/key-vault/general/overview) | Azure service to store and control access to tokens, passwords, certificates and API keys. |
+| [Google Secret Manager](https://cloud.google.com/security/products/secret-manager) | Google Cloud service to store, manage and access API keys, passwords and certificates. |
+
+## Encryption, Sync and Agent-Safe Config
+
+| Tool | What it does |
+| --- | --- |
+| [External Secrets Operator](https://github.com/external-secrets/external-secrets) | Kubernetes operator that syncs external secret stores into Kubernetes Secrets. |
+| [Sealed Secrets](https://github.com/bitnami/sealed-secrets) | Kubernetes tool for one-way encrypted Secrets that are safe to store in Git. |
+| [SOPS](https://github.com/getsops/sops) | Editor for encrypted secret files in YAML, JSON and ENV formats using KMS, age or PGP. |
+| [Varlock](https://github.com/dmno-dev/varlock) | AI-safe .env tool where agents read a schema while secrets load from vault backends. |
+
+## Secret Scanning Tools
+
+| Tool | What it does |
+| --- | --- |
+| [Gitleaks](https://github.com/gitleaks/gitleaks) | Scanner that detects passwords, API keys and tokens in Git repositories and files. |
+| [TruffleHog](https://github.com/trufflesecurity/trufflehog) | Scanner that finds, verifies and analyses leaked credentials in code and systems. |
+| [detect-secrets](https://github.com/Yelp/detect-secrets) | Tool that detects and prevents secrets in code with baselines and pre-commit hooks. |
+
+## Contributing
+
+Contributions are welcome. Please add one clean line per entry, use a real link that loads, and keep descriptions short. Use hyphen - instead of em dash. See [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## License
+
+[CC0-1.0](LICENSE)
