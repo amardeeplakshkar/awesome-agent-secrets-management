@@ -1,12 +1,12 @@
 # 🔐 Awesome Agent Secrets Management
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-agent-secrets-management/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-agent-secrets-management/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-21-blue.svg)](https://github.com/amardeeplakshkar/awesome-agent-secrets-management)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-agent-secrets-management/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-agent-secrets-management/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-22-blue.svg)](https://github.com/amardeeplakshkar/awesome-agent-secrets-management)
 
 A curated list of agent secrets management tools - Infisical, Agent Vault, OneCLI, HashiCorp Vault and more vaults, brokers, secrets platforms and scanners that keep API keys out of AI agents.
 
 ## Why This List
 
-AI agents need API keys to do useful work, but a long-lived key in a prompt, .env file or agent memory is a key that can leak. This list keeps it simple: 21 agent secrets management tools, covering agent vaults and brokers, secrets platforms, encryption, sync and agent-safe config tools, and secret scanners. General password managers for people do not fit this list. Each entry is one line: name, what it does, and link.
+AI agents need API keys to do useful work, but a long-lived key in a prompt, .env file or agent memory is a key that can leak. This list keeps it simple: 22 agent secrets management tools, covering agent vaults and brokers, secrets platforms, encryption, sync and agent-safe config tools, and secret scanners. General password managers for people do not fit this list. Each entry is one line: name, what it does, and link.
 
 ## Contents
 
@@ -25,6 +25,7 @@ AI agents need API keys to do useful work, but a long-lived key in a prompt, .en
 | [OneCLI](https://github.com/onecli/onecli) | Open-source credential gateway that injects API keys at request time so agents never hold them. |
 | [Akeyless](https://www.akeyless.io) | Secrets management platform for machines and AI agents that brokers access without exposing credentials. |
 | [Keyfence](https://github.com/aminueza/Keyfence) | MIT local proxy that blocks, redacts or placeholder-swaps API keys and secrets before coding-agent requests reach LLM APIs. |
+| [QBit Vault](https://github.com/qbitdevz/qbit-vault) | Local secrets broker for coding agents with an encrypted vault, MCP and native approval dialogs |
 
 ## Secrets Platforms
 
