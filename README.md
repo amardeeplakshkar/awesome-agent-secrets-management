@@ -1,12 +1,12 @@
 # 🔐 Awesome Agent Secrets Management
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-agent-secrets-management/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-agent-secrets-management/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-22-blue.svg)](https://github.com/amardeeplakshkar/awesome-agent-secrets-management)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-agent-secrets-management/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-agent-secrets-management/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-24-blue.svg)](https://github.com/amardeeplakshkar/awesome-agent-secrets-management)
 
 A curated list of agent secrets management tools - Infisical, Agent Vault, OneCLI, HashiCorp Vault and more vaults, brokers, secrets platforms and scanners that keep API keys out of AI agents.
 
 ## Why This List
 
-AI agents need API keys to do useful work, but a long-lived key in a prompt, .env file or agent memory is a key that can leak. This list keeps it simple: 22 agent secrets management tools, covering agent vaults and brokers, secrets platforms, encryption, sync and agent-safe config tools, and secret scanners. General password managers for people do not fit this list. Each entry is one line: name, what it does, and link.
+AI agents need API keys to do useful work, but a long-lived key in a prompt, .env file or agent memory is a key that can leak. This list keeps it simple: 24 agent secrets management tools, covering agent vaults and brokers, secrets platforms, encryption, sync and agent-safe config tools, and secret scanners. General password managers for people do not fit this list. Each entry is one line: name, what it does, and link.
 
 ## Contents
 
@@ -25,7 +25,8 @@ AI agents need API keys to do useful work, but a long-lived key in a prompt, .en
 | [OneCLI](https://github.com/onecli/onecli) | Open-source credential gateway that injects API keys at request time so agents never hold them. |
 | [Akeyless](https://www.akeyless.io) | Secrets management platform for machines and AI agents that brokers access without exposing credentials. |
 | [Keyfence](https://github.com/aminueza/Keyfence) | MIT local proxy that blocks, redacts or placeholder-swaps API keys and secrets before coding-agent requests reach LLM APIs. |
-| [QBit Vault](https://github.com/qbitdevz/qbit-vault) | Local secrets broker for coding agents with an encrypted vault, MCP and native approval dialogs |
+| [QBit Vault](https://github.com/qbitdevz/qbit-vault) | Local secrets broker for coding agents with an encrypted vault, MCP and native approval dialogs. |
+| [kv](https://github.com/DFanso/key-vault-for-llm) | Local secrets broker that lets coding agents use API keys and database passwords by handle, without seeing the values. |
 
 ## Secrets Platforms
 
@@ -41,6 +42,7 @@ AI agents need API keys to do useful work, but a long-lived key in a prompt, .en
 | [AWS Secrets Manager](https://docs.aws.amazon.com/secretsmanager/latest/userguide/auth-and-access_iam-policies.html) | AWS service that stores secrets and controls retrieval by applications and IAM roles. |
 | [Azure Key Vault](https://docs.microsoft.com/azure/key-vault/general/overview) | Azure service to store and control access to tokens, passwords, certificates and API keys. |
 | [Google Secret Manager](https://cloud.google.com/security/products/secret-manager) | Google Cloud service to store, manage and access API keys, passwords and certificates. |
+| [Dopbase](https://github.com/dophq/dopbase) | Self-hosted open-source secrets manager that gives AI coding agents a scoped token for only the secrets you grant. |
 
 ## Encryption, Sync and Agent-Safe Config
 
