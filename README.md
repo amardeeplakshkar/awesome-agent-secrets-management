@@ -1,12 +1,12 @@
 # 🔐 Awesome Agent Secrets Management
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-agent-secrets-management/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-agent-secrets-management/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-24-blue.svg)](https://github.com/amardeeplakshkar/awesome-agent-secrets-management)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-agent-secrets-management/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-agent-secrets-management/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-25-blue.svg)](https://github.com/amardeeplakshkar/awesome-agent-secrets-management)
 
 A curated list of agent secrets management tools - Infisical, Agent Vault, OneCLI, HashiCorp Vault and more vaults, brokers, secrets platforms and scanners that keep API keys out of AI agents.
 
 ## Why This List
 
-AI agents need API keys to do useful work, but a long-lived key in a prompt, .env file or agent memory is a key that can leak. This list keeps it simple: 24 agent secrets management tools, covering agent vaults and brokers, secrets platforms, encryption, sync and agent-safe config tools, and secret scanners. General password managers for people do not fit this list. Each entry is one line: name, what it does, and link.
+AI agents need API keys to do useful work, but a long-lived key in a prompt, .env file or agent memory is a key that can leak. This list keeps it simple: 25 agent secrets management tools, covering agent vaults and brokers, secrets platforms, encryption, sync and agent-safe config tools, and secret scanners. General password managers for people do not fit this list. Each entry is one line: name, what it does, and link.
 
 ## Contents
 
@@ -43,6 +43,7 @@ AI agents need API keys to do useful work, but a long-lived key in a prompt, .en
 | [Azure Key Vault](https://docs.microsoft.com/azure/key-vault/general/overview) | Azure service to store and control access to tokens, passwords, certificates and API keys. |
 | [Google Secret Manager](https://cloud.google.com/security/products/secret-manager) | Google Cloud service to store, manage and access API keys, passwords and certificates. |
 | [Dopbase](https://github.com/dophq/dopbase) | Self-hosted open-source secrets manager that gives AI coding agents a scoped token for only the secrets you grant. |
+| [Bitwarden Secrets Manager](https://bitwarden.com/products/secrets-manager/) | End-to-end encrypted secrets platform that injects scoped, expiring credentials into coding agent and CI processes. |
 
 ## Encryption, Sync and Agent-Safe Config
 
