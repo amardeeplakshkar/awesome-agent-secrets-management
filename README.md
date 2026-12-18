@@ -1,8 +1,8 @@
 # 🔐 Awesome Agent Secrets Management
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-agent-secrets-management/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-agent-secrets-management/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-29-blue.svg)](https://github.com/amardeeplakshkar/awesome-agent-secrets-management)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-agent-secrets-management/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-agent-secrets-management/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-30-blue.svg)](https://github.com/amardeeplakshkar/awesome-agent-secrets-management)
 
-A curated list of 29 agent secrets management tools - Infisical, Agent Vault, OneCLI, HashiCorp Vault and more vaults, brokers, secrets platforms and scanners that keep API keys out of AI agents. Every entry is verified before listing.
+A curated list of 30 agent secrets management tools - Infisical, Agent Vault, OneCLI, HashiCorp Vault and more vaults, brokers, secrets platforms and scanners that keep API keys out of AI agents. Every entry is verified before listing.
 
 ## Why This List
 
@@ -10,7 +10,7 @@ AI agents need API keys to do useful work, but a long-lived key in a prompt, .en
 
 ## Contents
 
-- [Agent Vaults and Brokers (10)](#agent-vaults-and-brokers)
+- [Agent Vaults and Brokers (11)](#agent-vaults-and-brokers)
 - [Secrets Platforms (12)](#secrets-platforms)
 - [Encryption, Sync and Agent-Safe Config (4)](#encryption-sync-and-agent-safe-config)
 - [Secret Scanning Tools (3)](#secret-scanning-tools)
@@ -32,6 +32,7 @@ AI agents need API keys to do useful work, but a long-lived key in a prompt, .en
 | [AWS Credential Daemon](https://github.com/aws/credential-daemon) | Open-source local daemon in preview that seals AWS and third-party secrets in your machine keystore and vends short-lived credentials to the CLI, SDKs and agents. |
 | [aquaman](https://github.com/tech4242/aquaman) | Local credential broker that injects API keys from your own vault at request time so agents never hold them. |
 | [Gazebo](https://gazebohq.com/) | Credential broker that gives each AI agent its own scoped identity and token for your API keys, with audit logs and revocation. |
+| [Onshore](https://github.com/Onshore-HQ/onshore) | Open-source data residency vault whose free AI gateway swaps personal data for placeholders before prompts reach a model. |
 
 ## Secrets Platforms
 
