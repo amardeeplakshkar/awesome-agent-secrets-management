@@ -2,7 +2,7 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-agent-secrets-management/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-agent-secrets-management/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-29-blue.svg)](https://github.com/amardeeplakshkar/awesome-agent-secrets-management)
 
-A curated list of agent secrets management tools - Infisical, Agent Vault, OneCLI, HashiCorp Vault and more vaults, brokers, secrets platforms and scanners that keep API keys out of AI agents.
+A curated list of 29 agent secrets management tools - Infisical, Agent Vault, OneCLI, HashiCorp Vault and more vaults, brokers, secrets platforms and scanners that keep API keys out of AI agents. Every entry is verified before listing.
 
 ## Why This List
 
@@ -10,12 +10,13 @@ AI agents need API keys to do useful work, but a long-lived key in a prompt, .en
 
 ## Contents
 
-- Agent Vaults and Brokers
-- Secrets Platforms
-- Encryption, Sync and Agent-Safe Config
-- Secret Scanning Tools
-- Contributing
-- License
+- [Agent Vaults and Brokers (10)](#agent-vaults-and-brokers)
+- [Secrets Platforms (12)](#secrets-platforms)
+- [Encryption, Sync and Agent-Safe Config (4)](#encryption-sync-and-agent-safe-config)
+- [Secret Scanning Tools (3)](#secret-scanning-tools)
+- [Related Lists](#related-lists)
+- [Contributing](#contributing)
+- [License](#license)
 
 ## Agent Vaults and Brokers
 
@@ -65,6 +66,19 @@ AI agents need API keys to do useful work, but a long-lived key in a prompt, .en
 | [Gitleaks](https://github.com/gitleaks/gitleaks) | Scanner that detects passwords, API keys and tokens in Git repositories and files. |
 | [TruffleHog](https://github.com/trufflesecurity/trufflehog) | Scanner that finds, verifies and analyses leaked credentials in code and systems. |
 | [detect-secrets](https://github.com/Yelp/detect-secrets) | Tool that detects and prevents secrets in code with baselines and pre-commit hooks. |
+
+## Related Lists
+
+- [Awesome AI Agents](https://github.com/amardeeplakshkar/awesome-ai-agents) - AI coding agents that plan, build, test and ship code
+- [Awesome Remote Coding Agents](https://github.com/amardeeplakshkar/awesome-remote-coding-agents) - control Claude Code, Codex and Cursor from your phone
+- [Awesome Claude Code Agent Skills](https://github.com/amardeeplakshkar/awesome-claude-code-agent-skills) - agent skills for Claude Code, Codex and Cursor
+- [Awesome Free LLM APIs](https://github.com/amardeeplakshkar/awesome-free-llm-apis) - permanently free LLM APIs
+- [Awesome Run LLMs Locally](https://github.com/amardeeplakshkar/awesome-run-llms-locally) - local LLM tools to run on your own hardware
+- [Awesome Local AI Coworkers](https://github.com/amardeeplakshkar/awesome-local-ai-coworkers) - local AI coworkers that run on your own machine
+- [Awesome Long-Running AI Agents](https://github.com/amardeeplakshkar/awesome-long-running-ai-agents) - persistent agents that keep working for hours or days
+- [Awesome Cursor Coding Plugins](https://github.com/amardeeplakshkar/awesome-cursor-coding-plugins) - Cursor plugins for AI coding agents
+- [Awesome Free Dev Tools](https://github.com/amardeeplakshkar/awesome-free-dev-tools) - free developer tools with no credit card required
+- [Awesome Generative UI for Agents](https://github.com/amardeeplakshkar/awesome-generative-ui-for-agents) - tools that let agents stream live interfaces
 
 ## Contributing
 
