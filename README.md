@@ -6,11 +6,11 @@ A curated list of 35 agent secrets management tools - Infisical, Agent Vault, On
 
 ## Why This List
 
-AI agents need API keys to do useful work, but a long-lived key in a prompt, .env file or agent memory is a key that can leak. This list keeps it simple: 34 agent secrets management tools, covering agent vaults and brokers, secrets platforms, encryption, sync and agent-safe config tools, and secret scanners. General password managers for people do not fit this list. Each entry is one line: name, what it does, and link.
+AI agents need API keys to do useful work, but a long-lived key in a prompt, .env file or agent memory is a key that can leak. This list keeps it simple: 35 agent secrets management tools, covering agent vaults and brokers, secrets platforms, encryption, sync and agent-safe config tools, and secret scanners. General password managers for people do not fit this list. Each entry is one line: name, what it does, and link.
 
 ## Contents
 
-- [Agent Vaults and Brokers (12)](#agent-vaults-and-brokers)
+- [Agent Vaults and Brokers (13)](#agent-vaults-and-brokers)
 - [Secrets Platforms (12)](#secrets-platforms)
 - [Encryption, Sync and Agent-Safe Config (6)](#encryption-sync-and-agent-safe-config)
 - [Secret Scanning Tools (4)](#secret-scanning-tools)
