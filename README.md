@@ -1,16 +1,16 @@
 # 🔐 Awesome Agent Secrets Management
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-agent-secrets-management/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-agent-secrets-management/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-35-blue.svg)](https://github.com/amardeeplakshkar/awesome-agent-secrets-management)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-agent-secrets-management/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-agent-secrets-management/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-36-blue.svg)](https://github.com/amardeeplakshkar/awesome-agent-secrets-management)
 
-A curated list of 35 agent secrets management tools - Infisical, Agent Vault, OneCLI, HashiCorp Vault and more vaults, brokers, secrets platforms and scanners that keep API keys out of AI agents. Every entry is verified before listing.
+A curated list of 36 agent secrets management tools - Infisical, Agent Vault, OneCLI, HashiCorp Vault and more vaults, brokers, secrets platforms and scanners that keep API keys out of AI agents. Every entry is verified before listing.
 
 ## Why This List
 
-AI agents need API keys to do useful work, but a long-lived key in a prompt, .env file or agent memory is a key that can leak. This list keeps it simple: 35 agent secrets management tools, covering agent vaults and brokers, secrets platforms, encryption, sync and agent-safe config tools, and secret scanners. General password managers for people do not fit this list. Each entry is one line: name, what it does, and link.
+AI agents need API keys to do useful work, but a long-lived key in a prompt, .env file or agent memory is a key that can leak. This list keeps it simple: 36 agent secrets management tools, covering agent vaults and brokers, secrets platforms, encryption, sync and agent-safe config tools, and secret scanners. General password managers for people do not fit this list. Each entry is one line: name, what it does, and link.
 
 ## Contents
 
-- [Agent Vaults and Brokers (13)](#agent-vaults-and-brokers)
+- [Agent Vaults and Brokers (14)](#agent-vaults-and-brokers)
 - [Secrets Platforms (12)](#secrets-platforms)
 - [Encryption, Sync and Agent-Safe Config (6)](#encryption-sync-and-agent-safe-config)
 - [Secret Scanning Tools (4)](#secret-scanning-tools)
@@ -35,6 +35,7 @@ AI agents need API keys to do useful work, but a long-lived key in a prompt, .en
 | [Onshore](https://github.com/Onshore-HQ/onshore) | Open-source data residency vault whose free AI gateway swaps personal data for placeholders before prompts reach a model. |
 | [Wundervault](https://www.wundervault.com/releases/1-0) | Broker that lets agents use secrets without holding them, with API, SSH, payment and signing support. |
 | [trstctl](https://github.com/ctlplne/trstctl) | Verifies an agent's workload identity and checks the requested scopes before issuing a short-lived X.509 certificate. |
+| [PrivateBrain](https://crystalbrain.ai/privatebrain) | Free credential relay that lets AI agents call APIs by secret name without ever holding the key, with host limits and read-only mode, 100 free calls a day. |
 
 ## Secrets Platforms
 
