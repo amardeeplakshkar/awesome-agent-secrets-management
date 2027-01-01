@@ -82,16 +82,16 @@ AI agents need API keys to do useful work, but a long-lived key in a prompt, .en
 
 ## Related Lists
 
-- [Awesome AI Agents](https://github.com/amardeeplakshkar/awesome-ai-agents) - AI coding agents that plan, build, test and ship code
-- [Awesome Remote Coding Agents](https://github.com/amardeeplakshkar/awesome-remote-coding-agents) - control Claude Code, Codex and Cursor from your phone
-- [Awesome Claude Code Agent Skills](https://github.com/amardeeplakshkar/awesome-claude-code-agent-skills) - agent skills for Claude Code, Codex and Cursor
-- [Awesome Free LLM APIs](https://github.com/amardeeplakshkar/awesome-free-llm-apis) - permanently free LLM APIs
-- [Awesome Run LLMs Locally](https://github.com/amardeeplakshkar/awesome-run-llms-locally) - local LLM tools to run on your own hardware
-- [Awesome Local AI Coworkers](https://github.com/amardeeplakshkar/awesome-local-ai-coworkers) - local AI coworkers that run on your own machine
-- [Awesome Long-Running AI Agents](https://github.com/amardeeplakshkar/awesome-long-running-ai-agents) - persistent agents that keep working for hours or days
-- [Awesome Cursor Coding Plugins](https://github.com/amardeeplakshkar/awesome-cursor-coding-plugins) - Cursor plugins for AI coding agents
-- [Awesome Free Dev Tools](https://github.com/amardeeplakshkar/awesome-free-dev-tools) - free developer tools with no credit card required
-- [Awesome Generative UI for Agents](https://github.com/amardeeplakshkar/awesome-generative-ui-for-agents) - tools that let agents stream live interfaces
+- [Awesome AI Agents](https://github.com/amardeeplakshkar/awesome-ai-agents) - 53 AI coding agents
+- [Awesome Remote Coding Agents](https://github.com/amardeeplakshkar/awesome-remote-coding-agents) - 68 tools to control coding agents from your phone
+- [Awesome Claude Code Agent Skills](https://github.com/amardeeplakshkar/awesome-claude-code-agent-skills) - 92 agent skills for Claude Code
+- [Awesome Free LLM APIs](https://github.com/amardeeplakshkar/awesome-free-llm-apis) - 64 permanently free LLM APIs
+- [Awesome Run LLMs Locally](https://github.com/amardeeplakshkar/awesome-run-llms-locally) - 63 tools to run LLMs locally
+- [Awesome Local AI Coworkers](https://github.com/amardeeplakshkar/awesome-local-ai-coworkers) - 50 local AI coworkers
+- [Awesome Long-Running AI Agents](https://github.com/amardeeplakshkar/awesome-long-running-ai-agents) - 37 persistent AI agents
+- [Awesome Cursor Coding Plugins](https://github.com/amardeeplakshkar/awesome-cursor-coding-plugins) - 43 Cursor coding plugins
+- [Awesome Free Dev Tools](https://github.com/amardeeplakshkar/awesome-free-dev-tools) - 103 free developer tools
+- [Awesome Generative UI for Agents](https://github.com/amardeeplakshkar/awesome-generative-ui-for-agents) - 27 generative UI tools for agents
 
 ## Contributing
 
