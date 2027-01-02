@@ -35,7 +35,7 @@ AI agents need API keys to do useful work, but a long-lived key in a prompt, .en
 | [Onshore](https://github.com/Onshore-HQ/onshore) | Open-source data residency vault whose free AI gateway swaps personal data for placeholders before prompts reach a model. |
 | [Wundervault](https://www.wundervault.com/releases/1-0) | Broker that lets agents use secrets without holding them, with API, SSH, payment and signing support. |
 | [trstctl](https://github.com/ctlplne/trstctl) | Verifies an agent's workload identity and checks the requested scopes before issuing a short-lived X.509 certificate. |
-| [Cloak](https://cloakkey.pages.dev/) | Windows vault and local proxy that replace API keys in supported AI app configurations with references. |
+| [CredLoop](https://credloop.pages.dev/) | Local vault and proxy that replace API keys in supported AI agent configurations with references. |
 | [PrivateBrain](https://crystalbrain.ai/privatebrain) | Free credential relay that lets AI agents call APIs by secret name without ever holding the key, with host limits and read-only mode, 100 free calls a day. |
 | [passbox](https://github.com/gabrielkoerich/passbox) | Free open-source password manager for AI agents where a Touch ID fingerprint releases one secret into one process, never into the agent, with age encryption and MCP. |
 | [Kylrix](https://github.com/Kylrix/kylrix) | Local-first encrypted vault and MCP server that lets agents use secrets by reference without exposing raw values in prompts. |
